@@ -3,7 +3,7 @@ import os
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app import drafts, health
+from app import draft, health
 
 app = FastAPI(title="Clinical Agent")
 app.add_middleware(
@@ -14,4 +14,4 @@ app.add_middleware(
 )
 
 app.include_router(health.router)
-app.include_router(drafts.router)
+app.include_router(draft.router)

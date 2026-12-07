@@ -20,3 +20,18 @@ curl http://127.0.0.1:8000/health
 The health endpoint responds with `{"status":"ok"}`. Interactive API documentation is available at <http://127.0.0.1:8000/docs>.
 
 Set `FRONTEND_ORIGIN` to the frontend's origin to configure CORS. It defaults to `http://localhost:3000`.
+
+## Run tests
+
+Install pytest in the active environment, then run the test suite:
+
+```bash
+python -m pip install pytest
+python -m pytest
+```
+
+To run only the draft endpoint tests:
+
+```bash
+python -m pytest -q app/draft_test.py
+```
