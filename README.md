@@ -8,10 +8,10 @@ Requires Python 3.10 or newer.
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-uvicorn main:app --reload
+uvicorn main:app --reload --host 0.0.0.0 --port 8000
 ```
 
-The API is available at <http://127.0.0.1:8000>. Check that it is running with:
+Keep that command running in the Codespace terminal. Make sure port `8000` is forwarded in the Codespaces **Ports** tab. The API is available at <http://127.0.0.1:8000> inside the Codespace; from your computer, use the forwarded `https://…-8000.app.github.dev` URL. Check the endpoint with:
 
 ```bash
 curl http://127.0.0.1:8000/health
