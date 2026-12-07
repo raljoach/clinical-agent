@@ -1,1 +1,22 @@
-# clinical-agent
+# Clinical Agent
+
+## Run locally
+
+Requires Python 3.10 or newer.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+uvicorn main:app --reload
+```
+
+The API is available at <http://127.0.0.1:8000>. Check that it is running with:
+
+```bash
+curl http://127.0.0.1:8000/health
+```
+
+The health endpoint responds with `{"status":"ok"}`. Interactive API documentation is available at <http://127.0.0.1:8000/docs>.
+
+Set `FRONTEND_ORIGIN` to the frontend's origin to configure CORS. It defaults to `http://localhost:3000`.
